@@ -303,3 +303,5 @@ figure { margin: 0; }
 @media (max-width: 600px) { .news-list, .record-list { padding-left: 4px; } }
 .record-title-link { color: inherit; }
 .record-title-link:hover { color: var(--accent); }
+.record-title > a.record-link { color: var(--accent); font-weight: 500; }
+.record-link:hover { text-decoration: underline; }
