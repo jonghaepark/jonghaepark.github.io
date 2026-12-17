@@ -155,6 +155,13 @@ figure { margin: 0; }
 .news-emoji-brain { font-size: 1em; }
 .news-emoji-robot { top: -0.14em; animation: robot-vibration 4s linear infinite; }
 .news-emoji-medal { top: -0.1em; transform-origin: 50% 0%; animation: medal-swing 4s ease-in-out infinite; }
+.news-emoji-party { top: -0.1em; transform-origin: 30% 90%; animation: party-pop 4s ease-in-out infinite; }
+@keyframes party-pop {
+  0%, 15%, 45%, 100% { transform: scale(1) rotate(0deg); }
+  22% { transform: scale(1.2) rotate(-12deg); }
+  30% { transform: scale(0.95) rotate(6deg); }
+  38% { transform: scale(1.05) rotate(-2deg); }
+}
 @keyframes medal-swing {
   0%, 15%, 45%, 100% { transform: rotate(0deg); filter: none; }
   20% { transform: rotate(16deg); }
@@ -251,7 +258,7 @@ figure { margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .news-emoji-research, .news-emoji-robot, .news-emoji-medal { animation: none; }
+  .news-emoji-research, .news-emoji-robot, .news-emoji-medal, .news-emoji-party { animation: none; }
 }
 
 /* All background sections use the full page width. */
