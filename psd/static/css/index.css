@@ -281,7 +281,7 @@ body {
 .psd-affiliations, .psd-venue { font-size: 20px !important; }
 .psd-venue { margin-top: 12px !important; }
 
-.container.psd-container { max-width: 984px !important; margin: 0 auto; }
+.container.psd-container { max-width: 886px !important; margin: 0 auto; }
 .container.psd-abstract { max-width: 592px !important; }
 .psd-abstract .column.is-four-fifths { width: 100%; flex: none; }
 
@@ -336,3 +336,7 @@ body {
   .section .title.is-3 + .title.is-4 { margin-top: 0 !important; }
   .section .content p { margin-bottom: 14px !important; }
 }
+
+/* Video captions, matched to the C-Slerp legend note */
+.psd-video-note { margin: 12px 0 0; text-align: center; font-family: 'Noto Sans', sans-serif; font-size: 14px; font-style: normal; color: #8a8a8a; }
+@media (max-width: 600px) { .psd-video-note { font-size: 12.5px; } }
