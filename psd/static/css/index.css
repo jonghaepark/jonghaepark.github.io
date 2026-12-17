@@ -281,8 +281,8 @@ body {
 .psd-affiliations, .psd-venue { font-size: 20px !important; }
 .psd-venue { margin-top: 12px !important; }
 
-.container.psd-container { max-width: 820px !important; margin: 0 auto; }
-.container.psd-abstract { max-width: 740px !important; }
+.container.psd-container { max-width: 984px !important; margin: 0 auto; }
+.container.psd-abstract { max-width: 592px !important; }
 .psd-abstract .column.is-four-fifths { width: 100%; flex: none; }
 
 .section .title.is-3 { font-size: 30px; font-weight: 600; color: #363636; }
