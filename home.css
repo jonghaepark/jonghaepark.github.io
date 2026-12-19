@@ -312,3 +312,8 @@ figure { margin: 0; }
 .record-title-link:hover { color: var(--accent); }
 .record-title > a.record-link { color: var(--accent); font-weight: 500; }
 .record-link:hover { text-decoration: underline; }
+
+/* C-Slerp thumbnail: never show the browser's own start-playback button. */
+#cslerp_video::-webkit-media-controls,
+#cslerp_video::-webkit-media-controls-start-playback-button,
+#cslerp_video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }
