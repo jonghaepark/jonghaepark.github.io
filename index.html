@@ -623,6 +623,29 @@
       try { ur3Overlay.currentTime = 0; } catch (_) {}
     }
 
+    /* The C-Slerp thumbnail always plays, on desktop too: retry play() when it loads,
+       when the tab comes back, and on the first click or key press if the browser blocked autoplay. */
+    const cslerpVideo = document.getElementById('cslerp_video');
+    if (cslerpVideo){
+      const playCslerp = function(){
+        if (!cslerpVideo.paused) return;
+        cslerpVideo.muted = true;
+        const result = cslerpVideo.play();
+        if (result && typeof result.catch === 'function') result.catch(function(){});
+      };
+      ['loadedmetadata', 'loadeddata', 'canplay'].forEach(function(eventName){
+        cslerpVideo.addEventListener(eventName, playCslerp, { once:true });
+      });
+      ['pointerdown', 'keydown', 'touchstart'].forEach(function(eventName){
+        document.addEventListener(eventName, playCslerp, { passive:true });
+      });
+      window.addEventListener('pageshow', playCslerp);
+      document.addEventListener('visibilitychange', function(){
+        if (!document.hidden) playCslerp();
+      });
+      playCslerp();
+    }
+
     /* Desktop keeps the original hover interactions exactly as written above. */
     if (window.siteSupportsHover()) return;
 
